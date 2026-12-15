@@ -1,0 +1,2 @@
+# .com
+craftnova minecraft sunucusu
